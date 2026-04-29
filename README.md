@@ -1,4 +1,4 @@
-# Birhan Study 
+# Birhan Study
 
 **Birhan Study** is a comprehensive educational companion designed to transform the learning experience for Ethiopian students. Whether you are preparing for university exams or navigating the new curriculum, Birhan Study provides the tools, AI-powered assistance, and curated resources needed to achieve academic excellence.
 
@@ -47,7 +47,7 @@ Utilize built-in AI to supercharge your study sessions:
 *(Note: Please replace these placeholders with actual screenshot links if hosting on GitHub)*
 | Study Interface | AI Assistant | Progress Tracking |
 | :---: | :---: | :---: |
-| ![Screen 1]([https://via.placeholder.com/200x400?text=Study+Notes](https://play-lh.googleusercontent.com/zwpqUSFQD79Tohdf78e0aqUyJ15wrch4GSZCqch4Xhxh93z5JEXCS7QBm0JrP67vYKBqvUa5OWjpdXeJWuMz6A=w5120-h2880-rw)) | ![Screen 2]([https://via.placeholder.com/200x400?text=AI+Tutor](https://play-lh.googleusercontent.com/l82JFNNSwTnIWzZvYhCyr21rOqhQudG9210hiZnvk2GEjKUFU9GFtFN828pmrjUFSaRM1hRXQeuvQMY6MsjLlg=w5120-h2880-rw)) | ![Screen 3]([https://via.placeholder.com/200x400?text=Schedule](https://play-lh.googleusercontent.com/EZMscU5VOR1WJOiKPU61teIgOWAJGvkWMym_kMM6EpAJv-ixFx31eJ6jVNVqJRIhr-y0eBDqvDVWAoC6GxwK=w5120-h2880-rw)) |
+| ![Screen 1](https://play-lh.googleusercontent.com/zwpqUSFQD79Tohdf78e0aqUyJ15wrch4GSZCqch4Xhxh93z5JEXCS7QBm0JrP67vYKBqvUa5OWjpdXeJWuMz6A=w5120-h2880-rw) | ![Screen 2](https://play-lh.googleusercontent.com/jB00lqQOz9Hs9GaOvgSZd-kKmr4M4PJCoFGSbANNAWJrW-3Vrs-WPMWFRm3as53UR6TOB_7F-c8LUrGS2h3y=w5120-h2880-rw) | ![Screen 3](https://play-lh.googleusercontent.com/l82JFNNSwTnIWzZvYhCyr21rOqhQudG9210hiZnvk2GEjKUFU9GFtFN828pmrjUFSaRM1hRXQeuvQMY6MsjLlg=w5120-h2880-rw) |
 
 ---
 
